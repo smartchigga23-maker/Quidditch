@@ -191,4 +191,7 @@ while running:
                 take_action("Quit")
             elif event.key == pygame.K_r:
                 take_action("Restart")
-
+class menu(pygame.sprite.Sprite):
+    def __init__(self):
+        super().__init__()
+        self.image = pygame.image.load("")
